@@ -1,0 +1,12 @@
+deskew: true
+max_iterations: 50
+voxel_size: 1
+max_range: 100
+min_range: 1
+convergence_criterion: 9.99999975e-06
+max_correspondence_distance: 0.5
+max_num_threads: 1
+initialization_phase: true
+max_expected_jerk: 3
+double_downsample: false
+min_beta: 200

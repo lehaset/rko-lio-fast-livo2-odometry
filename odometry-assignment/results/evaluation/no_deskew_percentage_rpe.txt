@@ -1,0 +1,10 @@
+Matched poses: 4376
+Reference path length: 288.52 m
+  1 m: 10.0116% (425 segments)
+  2 m: 5.1019% (423 segments)
+  5 m: 2.3731% (419 segments)
+ 10 m: 1.6156% (412 segments)
+ 20 m: 1.2994% (398 segments)
+ 50 m: 1.0541% (354 segments)
+100 m: 0.9100% (285 segments)
+Overall translational RPE: 3.3957%

@@ -1,0 +1,59 @@
+[INFO] [launch]: All log files can be found below /home/lehaset/.ros/log/2026-12-29-23-53-39-179248-Ledesta-514
+[INFO] [launch]: Default logging verbosity is set to INFO
+
+========================================
+
+Using Launch configuration:
+
+extrinsic_imu2base_quat_xyzw_xyz:
+- 0.0
+- 0.0
+- 0.0
+- 1.0
+- 0.05
+- 0.0
+- -0.12
+extrinsic_lidar2base_quat_xyzw_xyz:
+- 0.0
+- 0.0
+- 0.0
+- 1.0
+- 0.0
+- 0.0
+- 0.0
+double_downsample: false
+initialization_phase: true
+lidar_timestamps:
+    force_relative: true
+imu_topic: /imu_raw
+lidar_topic: /points_raw
+autodetect: false
+base_frame: lidar
+deskew: true
+mode: offline
+config_file: /home/lehaset/odometry-assignment/config/leg_kilo.yaml
+dump_results: true
+results_dir: /home/lehaset/odometry-assignment/results
+run_name: baseline
+rviz: false
+bag_path: /home/lehaset/odometry-assignment/datasets/corridor_humble_fixed
+
+========================================
+
+[INFO] [offline_node-1]: process started with pid [516]
+[offline_node-1] [0m[INFO] [1798577619.800587731] [rko_lio_offline_node]: Parsed imu extrinsic as:  0.05     0 -0.12     0     0     0[0m
+[offline_node-1] [0m[INFO] [1798577619.801172131] [rko_lio_offline_node]: Parsed lidar extrinsic as: 0 0 0 0 0 0[0m
+[offline_node-1] [0m[INFO] [1798577619.801410530] [rko_lio_offline_node]: Subscribed to IMU: /imu_raw and LiDAR: /points_raw. Max number of threads: 1. Publishing odometry to rko_lio/odom ( odom ) and acceleration estimates to rko_lio/lidar_acceleration. Deskewing is enabled.[0m
+[offline_node-1] [0m[INFO] [1798577619.801781230] [rko_lio_offline_node]: RKO LIO Node is up![0m
+[offline_node-1] [0m[INFO] [1798577619.821652209] [rko_lio_offline_node]: Loading /tf_static into the tf buffer[0m
+[offline_node-1] [31m[ERROR] [1798577619.831210699] [rosbag2_storage]: Could not load/open plugin with storage id 'mcap'[0m
+[offline_node-1] RKO LIO Offline Node took 0.276975 seconds.
+[offline_node-1] [31m[FATAL] [1798577619.847637782] [rko_lio_offline_node]: No storage could be initialized. Abort[0m
+[offline_node-1] Profiling results
+[offline_node-1] 	ROS Registration Loop:
+[offline_node-1] 		Execution count: 1
+[offline_node-1] 		Average time: 0.00 ms
+[offline_node-1] 		Std. dev. time: 0.00 ms
+[offline_node-1] 		Average frequency: 208333.33Hz
+[offline_node-1] 		Max (worst-case) frequency: 208333.33Hz
+[ERROR] [offline_node-1]: process has died [pid 516, exit code 1, cmd '/opt/ros/humble/lib/rko_lio/offline_node --ros-args --log-level info --ros-args --params-file /tmp/launch_params_vcxnf7k3'].

@@ -1,0 +1,11 @@
+*.bag
+*.mcap
+*.db3
+datasets/corridor_ros2/
+datasets/corridor_mcap/
+datasets/corridor_humble/
+datasets/corridor_humble_fixed/
+.venv/
+__pycache__/
+*.pyc
+datasets/corridor_tum.txt

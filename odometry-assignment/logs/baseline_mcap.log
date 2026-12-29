@@ -1,0 +1,94 @@
+[INFO] [launch]: All log files can be found below /home/lehaset/.ros/log/2026-12-29-23-56-02-351974-Ledesta-1056
+[INFO] [launch]: Default logging verbosity is set to INFO
+
+========================================
+
+Using Launch configuration:
+
+extrinsic_imu2base_quat_xyzw_xyz:
+- 0.0
+- 0.0
+- 0.0
+- 1.0
+- 0.05
+- 0.0
+- -0.12
+extrinsic_lidar2base_quat_xyzw_xyz:
+- 0.0
+- 0.0
+- 0.0
+- 1.0
+- 0.0
+- 0.0
+- 0.0
+double_downsample: false
+initialization_phase: true
+lidar_timestamps:
+    force_relative: true
+imu_topic: /imu_raw
+lidar_topic: /points_raw
+autodetect: false
+imu_frame: imu_link
+lidar_frame: velodyne
+base_frame: velodyne
+deskew: true
+mode: offline
+config_file: /home/lehaset/odometry-assignment/config/leg_kilo.yaml
+dump_results: true
+results_dir: /home/lehaset/odometry-assignment/results
+run_name: baseline
+rviz: false
+bag_path: /home/lehaset/odometry-assignment/datasets/corridor_humble_fixed
+
+========================================
+
+[INFO] [offline_node-1]: process started with pid [1058]
+[offline_node-1] [0m[INFO] [1798577762.571440973] [rko_lio_offline_node]: Parsed imu extrinsic as:  0.05     0 -0.12     0     0     0[0m
+[offline_node-1] [0m[INFO] [1798577762.571738155] [rko_lio_offline_node]: Parsed lidar extrinsic as: 0 0 0 0 0 0[0m
+[offline_node-1] [0m[INFO] [1798577762.571821450] [rko_lio_offline_node]: Subscribed to IMU: /imu_raw (frame imu_link) and LiDAR: /points_raw (frame velodyne). Max number of threads: 1. Publishing odometry to rko_lio/odom ( odom ) and acceleration estimates to rko_lio/lidar_acceleration. Deskewing is enabled.[0m
+[offline_node-1] [0m[INFO] [1798577762.571913945] [rko_lio_offline_node]: RKO LIO Node is up![0m
+[offline_node-1] [0m[INFO] [1798577762.574701879] [rko_lio_offline_node]: Loading /tf_static into the tf buffer[0m
+[offline_node-1] [0m[INFO] [1798577762.690468176] [rko_lio_offline_node]: Bag reader initialized with total message count: 226460[0m
+[offline_node-1] [33m[WARN] [1798577762.721326336] [rko_lio_offline_node]: Skipping IMU, waiting for first LiDAR message.[0m
+[offline_node-1] [0m[INFO] [1798577762.723944080] [rko_lio_offline_node]: Odometry map frame initialized using 50 IMU measurements. Estimated initial rotation [se(3)] is  -0.0356032 -0.00216004           0[0m
+[offline_node-1] [0m[INFO] [1798577762.724099271] [rko_lio_offline_node]: Estimated accel bias: -0.000203105   0.00334769   -0.0939884, gyro bias:  0.000218689  -0.00294083 -0.000427726[0m
+[offline_node-1] [33m[WARN] [1798577762.758688108] [rko_lio_offline_node]: Lidar buffer size: 5, max_lidar_buffer_size: 10, throttling the bag reading thread as it's too fast.
+[offline_node-1] [0m
+[offline_node-1] [33m[WARN] [1798577763.679765552] [rko_lio_offline_node]: Received IMU message with a very short delta to previous IMU message. Ignoring all such messages.[0m
+[offline_node-1] [0m[INFO] [1798577812.932809527] [rko_lio_offline_node]: Poses written to /home/lehaset/odometry-assignment/results/baseline_0/baseline_tum_0.txt[0m
+[offline_node-1] 
+[offline_node-1] >>> [rcutils|error_handling.c:108] rcutils_set_error_state()
+[offline_node-1] This error state is being overwritten:
+[offline_node-1] 
+[offline_node-1]   'Handle's typesupport identifier (rosidl_typesupport_cpp) is not supported by this library, at ./src/type_support_dispatch.hpp:111'
+[offline_node-1] 
+[offline_node-1] with this new error message:
+[offline_node-1] 
+[offline_node-1]   'publisher's context is invalid, at ./src/rcl/publisher.c:389'
+[offline_node-1] 
+[offline_node-1] rcutils_reset_error() should be called after error handling to avoid this.
+[offline_node-1] <<<
+[offline_node-1] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+[offline_node-1] [0m[INFO] [1798577812.933278813] [rko_lio_offline_node]: Configuration written to /home/lehaset/odometry-assignment/results/baseline_0/config.yaml[0m
+[offline_node-1] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+[offline_node-1] RKO LIO Offline Node took 50.4265 seconds.
+[offline_node-1] Profiling results
+[offline_node-1] 	ICP:
+[offline_node-1] 		Execution count: 4419
+[offline_node-1] 		Average time: 6.81 ms
+[offline_node-1] 		Std. dev. time: 4.02 ms
+[offline_node-1] 		Average frequency: 146.80Hz
+[offline_node-1] 		Max (worst-case) frequency: 22.55Hz
+[offline_node-1] 	Deskew:
+[offline_node-1] 		Execution count: 4420
+[offline_node-1] 		Average time: 1.61 ms
+[offline_node-1] 		Std. dev. time: 0.61 ms
+[offline_node-1] 		Average frequency: 621.91Hz
+[offline_node-1] 		Max (worst-case) frequency: 162.92Hz
+[offline_node-1] 	ROS Registration Loop:
+[offline_node-1] 		Execution count: 4422
+[offline_node-1] 		Average time: 10.47 ms
+[offline_node-1] 		Std. dev. time: 4.29 ms
+[offline_node-1] 		Average frequency: 95.51Hz
+[offline_node-1] 		Max (worst-case) frequency: 19.70Hz
+[INFO] [offline_node-1]: process has finished cleanly [pid 1058]
