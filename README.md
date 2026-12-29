@@ -62,18 +62,3 @@ python scripts/plot_comparison.py
 ```
 
 The audit has already been run against the student's uploaded reference and estimated trajectories; it reproduces ATE RMSE and custom segment RPE. The original ROS commands were run on the student's computer; wrapper scripts have been syntax-checked here and are not independently executed on ROS in this workspace.
-
-### Publish the repository
-
-Extract the archive, open the extracted root with README.md, and create an empty GitHub or GitLab repository. Review the files for personal paths before making them public. In a terminal at the extracted root:
-
-```bash
-git init
-git add .
-git commit -m "Add odometry experiment, configuration and evaluation evidence"
-git branch -M main
-git remote add origin YOUR_REPOSITORY_URL
-git push -u origin main
-```
-
-Use the actual remote URL, then add the repository link to the report submission. Do not commit the ROS bag or separately downloaded reference data.
